@@ -1,10 +1,13 @@
-import type { XyTsupConfig } from '@xylabs/toolchain'
-const config: XyTsupConfig = {
+import type { XyConfig } from '@ariestools/toolchain'
+
+const config: XyConfig = {
   commands: {
     deplint: {
-      exclude: ['@emotion/styled']
-    }
-  }
+      packages: {
+        '@emotion/styled': { placement: 'dev', presence: 'allowed' },
+      },
+    },
+  },
 }
 
 export default config

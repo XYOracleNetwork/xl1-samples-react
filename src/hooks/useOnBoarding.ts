@@ -1,7 +1,9 @@
-import { delay } from '@xylabs/delay'
 import {
-  isDefined, isDefinedNotNull, isUndefined,
-} from '@xylabs/typeof'
+  delay,
+  isDefined,
+  isDefinedNotNull,
+  isUndefined,
+} from '@ariestools/sdk'
 import { useGatewayFromWallet } from '@xyo-network/xl1-react-client-sdk'
 import { useEffect, useState } from 'react'
 
