@@ -1,9 +1,12 @@
+import { isDefined } from '@ariestools/sdk'
 import type { AlertProps } from '@mui/material'
 import {
-  Alert, AlertTitle, Button, Collapse,
+  Alert,
+  AlertTitle,
+  Button,
+  Collapse,
   Stack,
 } from '@mui/material'
-import { isDefined } from '@ariestools/sdk'
 import React, { useState } from 'react'
 
 export interface CollapsableAlertProps extends AlertProps {
@@ -11,7 +14,9 @@ export interface CollapsableAlertProps extends AlertProps {
 }
 
 export const CollapsibleAlert: React.FC<CollapsableAlertProps> = ({
-  alertTitle, sx, ...props
+  alertTitle,
+  sx,
+  ...props
 }) => {
   const [open, setOpen] = useState(true)
 
@@ -23,7 +28,13 @@ export const CollapsibleAlert: React.FC<CollapsableAlertProps> = ({
       </Collapse>
       {open
         ? (
-            <Stack width="100%" flexDirection="row" justifyContent="flex-end" mt={2}>
+            <Stack sx={{
+              width: '100%',
+              flexDirection: 'row',
+              justifyContent: 'flex-end',
+              mt: 2,
+            }}
+            >
               <Button variant="outlined" size="small" onClick={() => setOpen(false)}>Done!</Button>
             </Stack>
           )

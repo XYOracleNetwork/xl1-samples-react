@@ -1,8 +1,12 @@
 import type { AlertProps } from '@mui/material'
 import {
-  Alert, AlertTitle, Button, Grow, Stack, Typography,
+  Alert,
+  AlertTitle,
+  Button,
+  Grow,
+  Stack,
+  Typography,
 } from '@mui/material'
-// eslint-disable-next-line import-x/no-internal-modules
 import { grey } from '@mui/material/colors'
 import { useState } from 'react'
 
@@ -30,11 +34,11 @@ const StartProducerAlert: React.FC<AlertProps> = (props) => {
       </Typography>
       <Typography
         variant="body2"
-        fontFamily="monospace"
-        mt={1}
-        px={2}
-        py={1}
         sx={{
+          fontFamily: 'monospace',
+          mt: 1,
+          px: 2,
+          py: 1,
           display: 'flex',
           flexDirection: 'row',
           justifyContent: 'space-between',
@@ -46,9 +50,9 @@ const StartProducerAlert: React.FC<AlertProps> = (props) => {
         }}
       >
         <code>{START_COMMAND}</code>
-        <Stack component="span" direction="row" spacing={1} alignItems="center">
+        <Stack component="span" direction="row" spacing={1} sx={{ alignItems: 'center' }}>
           <Grow in={copied}>
-            <Typography fontWeight="bold" variant="caption" color="textSecondary">
+            <Typography variant="caption" color="textSecondary" sx={{ fontWeight: 'bold' }}>
               Copied!
             </Typography>
           </Grow>

@@ -1,6 +1,11 @@
 import type { AlertProps } from '@mui/material'
 import {
-  Alert, AlertTitle, Button, Link, List, ListItem,
+  Alert,
+  AlertTitle,
+  Button,
+  Link,
+  List,
+  ListItem,
   Stack,
 } from '@mui/material'
 
@@ -16,8 +21,8 @@ const InstallWalletAlert: React.FC<AlertProps> = (props) => {
       <Link href="https://chromewebstore.google.com/detail/xl1-wallet/fblbagcjeigmhakkfgjpdlcapcgmcfbm" target="_blank">wallet</Link>
       {' '}
       from the chrome web store to use this site.
-      <Stack alignItems="start" mt={1}>
-        <Button variant="contained" onClick={() => globalThis.location.reload()}>Refresh</Button>
+      <Stack sx={{ alignItems: 'start', mt: 1 }}>
+        <Button variant="contained" onClick={() => location.reload()}>Refresh</Button>
       </Stack>
     </Alert>
   )

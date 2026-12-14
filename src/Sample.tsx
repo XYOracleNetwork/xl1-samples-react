@@ -1,15 +1,22 @@
 import {
-  Alert, Container, Stack,
+  assertEx,
+  type Hash,
+  isHash,
+  isUndefined,
+} from '@ariestools/sdk'
+import {
+  Alert,
+  Container,
+  Stack,
 } from '@mui/material'
-import { assertEx } from '@xylabs/assert'
-import type { Hash } from '@xylabs/hex'
-import { isHash } from '@xylabs/hex'
-import { isUndefined } from '@xylabs/typeof'
 import { useGatewayFromWallet } from '@xyo-network/xl1-react-client-sdk'
 import { useState } from 'react'
 
 import {
-  Onboarding, SubmitTransactionButton, TxConfirmedAlert, WelcomeStack,
+  Onboarding,
+  SubmitTransactionButton,
+  TxConfirmedAlert,
+  WelcomeStack,
 } from './components/index.ts'
 import { buildSamplePayloads, LocalGatewayName } from './helpers/index.ts'
 
@@ -37,10 +44,17 @@ export const XL1BrowserSample = () => {
 
   return (
     <Container sx={{
-      display: 'flex', flexDirection: 'column', alignItems: 'center',
+      display: 'flex',
+      flexDirection: 'column',
+      alignItems: 'center',
     }}
     >
-      <Stack width={{ xs: '100%', sm: '600px' }} gap={2} p={2}>
+      <Stack sx={{
+        width: { xs: '100%', sm: '600px' },
+        gap: 2,
+        p: 2,
+      }}
+      >
         {gatewayError ? <Alert severity="error">{gatewayError.message}</Alert> : null}
         {error ? <Alert severity="error">{error.message}</Alert> : null}
         <WelcomeStack />

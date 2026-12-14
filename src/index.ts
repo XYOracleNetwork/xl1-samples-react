@@ -1,2 +1,2 @@
-export * from './root.tsx'
+import './root.tsx'
 export * from './Sample.tsx'

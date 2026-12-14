@@ -1,5 +1,5 @@
-import { type Id, IdSchema } from '@xyo-network/id-payload-plugin'
-import { PayloadBuilder } from '@xyo-network/payload-builder'
+import { type Id, IdSchema } from '@xyo-network/sdk-protocol/id-payload-plugin'
+import { PayloadBuilder } from '@xyo-network/sdk-protocol/payload-builder'
 import { type HashPayload, HashSchema } from '@xyo-network/xl1-protocol'
 
 export const buildSamplePayloads = async () => {

@@ -1,0 +1,10 @@
+allowBuilds:
+  esbuild: true
+  lmdb: true
+  msgpackr-extract: true
+  protobufjs: true
+  unrs-resolver: true
+minimumReleaseAge: 1440
+minimumReleaseAgeExclude:
+  - '@ariestools/*'
+  - '@xyo-network/*'

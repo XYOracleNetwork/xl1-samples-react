@@ -1,6 +1,6 @@
+import { isUndefined } from '@ariestools/sdk'
 import type { ButtonProps } from '@mui/material'
 import { Button } from '@mui/material'
-import { isUndefined } from '@xylabs/typeof'
 import { useGatewayFromWallet } from '@xyo-network/xl1-react-client-sdk'
 
 import { LocalGatewayName } from '../../helpers/index.ts'

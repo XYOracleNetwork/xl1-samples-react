@@ -1,7 +1,10 @@
+import type { Hash } from '@ariestools/sdk'
 import {
-  Alert, type AlertProps, AlertTitle, Link,
+  Alert,
+  type AlertProps,
+  AlertTitle,
+  Link,
 } from '@mui/material'
-import type { Hash } from '@xylabs/hex'
 
 export interface TxConfirmedAlertProps extends AlertProps {
   hash?: Hash

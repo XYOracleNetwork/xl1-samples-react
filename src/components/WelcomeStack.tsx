@@ -1,12 +1,11 @@
 import type { StackProps } from '@mui/material'
 import { Stack, Typography } from '@mui/material'
 
-// eslint-disable-next-line import-x/no-internal-modules
 import Xl13DLogo from '../images/XL1_3D_Token_Mainnet.svg'
 
-export const WelcomeStack: React.FC<StackProps> = (props) => {
+export const WelcomeStack: React.FC<StackProps> = ({ sx, ...props }) => {
   return (
-    <Stack gap={1} {...props}>
+    <Stack sx={{ gap: 1, ...sx }} {...props}>
       <Typography variant="h4" sx={{ display: 'inline-flex' }}>
         <img src={Xl13DLogo} height={38} width={38} style={{ marginRight: '10px' }} />
         XL1 Browser Sample
