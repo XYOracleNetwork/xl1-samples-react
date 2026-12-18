@@ -8,3 +8,5 @@ minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
   - '@ariestools/*'
   - '@xyo-network/*'
+verifyDepsBeforeRun: warn
+

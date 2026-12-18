@@ -195,7 +195,7 @@ importers:
         version: 5.10.22(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@xyo-network/sdk@9.0.2(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@xyo-network/sdk-protocol@9.0.3(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(ajv@8.20.0)(ethers@6.17.0)(supports-color@7.2.0)(typescript@6.0.3)(webextension-polyfill@0.12.0)(zod@4.6.7))(zod@4.6.7))(ajv@8.20.0)(supports-color@7.2.0)(typescript@6.0.3)(webextension-polyfill@0.12.0)(zod@4.6.7)
       '@xyo-network/xl1-react-client-sdk':
         specifier: ~5.10.22
-        version: 5.10.22(855f4b6a1b17111d513feacd52a8983e)
+        version: 5.10.22(38d5f6d0c2d055bcc3ca85afda43c30f)
       react:
         specifier: ~19.3.1
         version: 19.3.1
@@ -207,17 +207,17 @@ importers:
         specifier: ~11.2.3
         version: 11.2.3(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       '@ariestools/toolchain':
-        specifier: ~11.2.3
-        version: 11.2.3(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
+        specifier: ~11.4.0
+        version: 11.4.0(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       '@ariestools/tsconfig':
-        specifier: ~11.2.3
-        version: 11.2.3
+        specifier: ~11.4.0
+        version: 11.4.0
       '@ariestools/tsconfig-dom':
-        specifier: ~11.2.3
-        version: 11.2.3(@ariestools/tsconfig@11.2.3)
+        specifier: ~11.4.0
+        version: 11.4.0(@ariestools/tsconfig@11.4.0)
       '@ariestools/tsconfig-react':
-        specifier: ~11.2.3
-        version: 11.2.3(@ariestools/tsconfig-dom@11.2.3(@ariestools/tsconfig@11.2.3))(@ariestools/tsconfig@11.2.3)
+        specifier: ~11.4.0
+        version: 11.4.0(@ariestools/tsconfig-dom@11.4.0(@ariestools/tsconfig@11.4.0))(@ariestools/tsconfig@11.4.0)
       '@types/node':
         specifier: ~26.6.4
         version: 26.6.12
@@ -305,6 +305,13 @@ packages:
 
   '@ariestools/eslint-config-flat@11.2.3':
     resolution: {integrity: sha512-s08ltuCz5iOeT1klmhwrTxhtvs4AUOF0wNIcvdt7jx+MIUZ5VWqmu2CjGz41kgJIdk/Qr5ZP5s2OsSc11TwT8g==}
+    engines: {node: '>=22'}
+    peerDependencies:
+      eslint: ^10.3
+      eslint-import-resolver-typescript: ^4.4
+
+  '@ariestools/eslint-config-flat@11.4.0':
+    resolution: {integrity: sha512-xW+x36lDf/LnaJmhB1Q9dm12/UJi2oktjCqtHe6TH9Ep2btYkAFhyFJI/8oQMPP+olQ28KToH299mKlOuyR4QQ==}
     engines: {node: '>=22'}
     peerDependencies:
       eslint: ^10.3
@@ -437,29 +444,29 @@ packages:
     peerDependencies:
       observable-fns: ^0.6
 
-  '@ariestools/toolchain@11.2.3':
-    resolution: {integrity: sha512-w2L9dXoZm9n9FZlsqigUvxcR7pOHibTrMWd2OaRpbQ0TqOXV7Iws5mgsW7cXX/onL5j4yv3yprwSjJuuzFdjLg==}
+  '@ariestools/toolchain@11.4.0':
+    resolution: {integrity: sha512-XHrDF605j+tqXiCivG+GBasvS4rtzf9TqOEzEtj4TKLccZliVoHLW52lWC2PStM/8571LMfWR6NcKn1WBCg3lg==}
     engines: {node: '>=22'}
     hasBin: true
     peerDependencies:
       eslint: ^10.3
       typescript: ^5.9 || ^6.0
 
-  '@ariestools/tsconfig-dom@11.2.3':
-    resolution: {integrity: sha512-8HXt8Nvk2CbhlUqr6y4HH16WxqeI4hl1zlJTPhpyPlhR+pouhg68PZPmrIF7Y92KUDvjMlVdO4kpqGledKtwWw==}
+  '@ariestools/tsconfig-dom@11.4.0':
+    resolution: {integrity: sha512-4a9VYPzOBltNlrA72yTBWt6sor4pjJk29JwbTGrlSnCpJXfbfHeqUEPqiEdeWqc9jSu/diq4STHXFl6eXh2Ctw==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@ariestools/tsconfig': ~11.2.3
+      '@ariestools/tsconfig': ~11.4.0
 
-  '@ariestools/tsconfig-react@11.2.3':
-    resolution: {integrity: sha512-T9uJDymPH4f7z2nwdYzTGUFDpWFXvpgftsBXjLfgem5HrLtsSBZpvYgj0hskp7iM7Hvv3Nl/p5qhRksRDrr3gw==}
+  '@ariestools/tsconfig-react@11.4.0':
+    resolution: {integrity: sha512-FmC3+K5BEdWq6oZTZuza9VYprN/TymSQTK2YoC2kltyz2BVZZnDV7urxyfWo2Vm6KTXFgcqeXirQUp8kMLZxdw==}
     engines: {node: '>=22'}
     peerDependencies:
-      '@ariestools/tsconfig': ~11.2.3
-      '@ariestools/tsconfig-dom': ~11.2.3
+      '@ariestools/tsconfig': ~11.4.0
+      '@ariestools/tsconfig-dom': ~11.4.0
 
-  '@ariestools/tsconfig@11.2.3':
-    resolution: {integrity: sha512-q0AQBIIaZU9yndeMdsEgR52gMYx4YEnTRPhYYU+wK0QT3+oqutUzH/p84Nx+sOIbvfMhy8vR3H8hffNsiRPqwg==}
+  '@ariestools/tsconfig@11.4.0':
+    resolution: {integrity: sha512-QW+YORGSGt5AAzzVAOmmN3DsKdknfU2ZNaCaL8Ms1Vuynlzij3Lp3GLMEvylHvrT8EgHwqrunXKXRzsqpJ/jMg==}
     engines: {node: '>=22'}
 
   '@aws-sdk/checksums@3.1002.9':
@@ -2737,9 +2744,6 @@ packages:
     resolution: {integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==}
     engines: {node: '>= 4'}
 
-  immer@11.2.14:
-    resolution: {integrity: sha512-Xujh/D+NWN1mM/eJb30ASOOTrI74DA6BV+SdkvfeIvHt8Pk70h0lP5l4LRIvBcEujxbw7LbVTFvcxgGg6pgvKA==}
-
   import-fresh@3.3.1:
     resolution: {integrity: sha512-TR3KfrTZTYLPB6jUjfx6MF9WcWrHL9su5TObK4ZkYgBdWKPOFoSoQIdEuTuR82pmtxH2spWG9h6etwfr1pLBqQ==}
     engines: {node: '>=6'}
@@ -3659,11 +3663,6 @@ packages:
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
 
-  use-sync-external-store@1.7.0:
-    resolution: {integrity: sha512-6L+EeigHMQhdaIPNIFUKwfWJSwWFQ8gJbJ2DLOs5sDIegTwR9fRxvnM3uciHKjIZhFz+KAv2emhWMRvDmMcY8A==}
-    peerDependencies:
-      react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
-
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
@@ -3947,6 +3946,28 @@ snapshots:
       - supports-color
       - typescript
 
+  '@ariestools/eslint-config-flat@11.4.0(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)':
+    dependencies:
+      '@eslint/js': 10.0.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
+      '@eslint/json': 2.1.2
+      '@eslint/markdown': 9.0.0(supports-color@7.2.0)
+      '@stylistic/eslint-plugin': 6.1.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
+      '@typescript-eslint/eslint-plugin': 8.75.0(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
+      '@typescript-eslint/parser': 8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
+      eslint: 10.16.0(jiti@2.7.0)(supports-color@7.2.0)
+      eslint-import-resolver-typescript: 4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)
+      eslint-plugin-import-x: 4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)
+      eslint-plugin-simple-import-sort: 14.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
+      eslint-plugin-unicorn: 80.0.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(typescript@6.0.3)
+      eslint-plugin-workspaces: 0.12.1(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))
+    transitivePeerDependencies:
+      - '@typescript-eslint/utils'
+      - '@typescript/native'
+      - eslint-import-resolver-node
+      - oxlint
+      - supports-color
+      - typescript
+
   '@ariestools/eslint-config-react-flat@11.2.3(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)':
     dependencies:
       '@ariestools/eslint-config-flat': 11.2.3(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
@@ -4081,12 +4102,12 @@ snapshots:
       - '@types/react'
       - react-dom
 
-  '@ariestools/sdk-react-json-viewer@13.0.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(immer@11.2.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))':
+  '@ariestools/sdk-react-json-viewer@13.0.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@mui/material': 9.5.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx: 2.1.1
       react: 19.3.1
-      zustand: 5.1.0(@types/react@19.3.3)(immer@11.2.14)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
+      zustand: 5.1.0(@types/react@19.3.3)(react@19.3.1)
     transitivePeerDependencies:
       - '@emotion/react'
       - '@emotion/styled'
@@ -4128,14 +4149,14 @@ snapshots:
       - '@types/react'
       - react-dom
 
-  '@ariestools/sdk-react@13.0.0(94a586a4f1ab6e5e3044536b0eaff98c)':
-    dependencies:
+  ? '@ariestools/sdk-react@13.0.0(@ariestools/eth-address@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@ariestools/pixel@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ethers@6.17.0)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)'
+  : dependencies:
       '@ariestools/sdk-react-analytics': 13.0.0(@ariestools/pixel@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@ariestools/sdk-react-app': 13.0.0(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@ariestools/sdk-react-crypto': 13.0.0(@ariestools/eth-address@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ethers@6.17.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
       '@ariestools/sdk-react-foundation': 13.0.0(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@ariestools/sdk-react-identicon': 13.0.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@ariestools/sdk-react-json-viewer': 13.0.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(immer@11.2.14)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
+      '@ariestools/sdk-react-json-viewer': 13.0.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@ariestools/sdk-react-motion': 13.0.0(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@ariestools/sdk-react-number-status': 13.0.0(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       '@ariestools/sdk-react-ui': 13.0.0(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
@@ -4183,9 +4204,9 @@ snapshots:
       - supports-color
       - zod
 
-  '@ariestools/toolchain@11.2.3(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)':
+  '@ariestools/toolchain@11.4.0(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)':
     dependencies:
-      '@ariestools/eslint-config-flat': 11.2.3(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
+      '@ariestools/eslint-config-flat': 11.4.0(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-import-resolver-typescript@4.4.6(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint-plugin-import-x@4.19.1(@typescript-eslint/parser@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.75.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3)
       esbuild: 0.28.2
       eslint: 10.16.0(jiti@2.7.0)(supports-color@7.2.0)
       jiti: 2.7.0
@@ -4198,16 +4219,16 @@ snapshots:
       - oxlint
       - supports-color
 
-  '@ariestools/tsconfig-dom@11.2.3(@ariestools/tsconfig@11.2.3)':
+  '@ariestools/tsconfig-dom@11.4.0(@ariestools/tsconfig@11.4.0)':
     dependencies:
-      '@ariestools/tsconfig': 11.2.3
+      '@ariestools/tsconfig': 11.4.0
 
-  '@ariestools/tsconfig-react@11.2.3(@ariestools/tsconfig-dom@11.2.3(@ariestools/tsconfig@11.2.3))(@ariestools/tsconfig@11.2.3)':
+  '@ariestools/tsconfig-react@11.4.0(@ariestools/tsconfig-dom@11.4.0(@ariestools/tsconfig@11.4.0))(@ariestools/tsconfig@11.4.0)':
     dependencies:
-      '@ariestools/tsconfig': 11.2.3
-      '@ariestools/tsconfig-dom': 11.2.3(@ariestools/tsconfig@11.2.3)
+      '@ariestools/tsconfig': 11.4.0
+      '@ariestools/tsconfig-dom': 11.4.0(@ariestools/tsconfig@11.4.0)
 
-  '@ariestools/tsconfig@11.2.3': {}
+  '@ariestools/tsconfig@11.4.0': {}
 
   '@aws-sdk/checksums@3.1002.9':
     dependencies:
@@ -5875,9 +5896,9 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@xyo-network/xl1-blockies@5.10.22(94a586a4f1ab6e5e3044536b0eaff98c)':
-    dependencies:
-      '@ariestools/sdk-react': 13.0.0(94a586a4f1ab6e5e3044536b0eaff98c)
+  ? '@xyo-network/xl1-blockies@5.10.22(@ariestools/eth-address@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@ariestools/pixel@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ethers@6.17.0)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)'
+  : dependencies:
+      '@ariestools/sdk-react': 13.0.0(@ariestools/eth-address@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@ariestools/pixel@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ethers@6.17.0)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
       '@mui/icons-material': 9.6.0(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react@19.3.1)
       '@mui/material': 9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
@@ -5967,16 +5988,16 @@ snapshots:
       - utf-8-validate
       - webextension-polyfill
 
-  '@xyo-network/xl1-react-client-sdk@5.10.22(855f4b6a1b17111d513feacd52a8983e)':
+  '@xyo-network/xl1-react-client-sdk@5.10.22(38d5f6d0c2d055bcc3ca85afda43c30f)':
     dependencies:
       '@ariestools/browser-kit-page': 2.0.0(@ariestools/actor-model@2.0.1(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(zod@4.6.7))(@ariestools/actor-system@2.0.1(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(zod@4.6.7))(@ariestools/provider-model@2.0.1(zod@4.6.7))(@ariestools/provider@2.0.1(zod@4.6.7))(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(zod@4.6.7)
       '@ariestools/eth-address': 10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7)
       '@ariestools/sdk': 10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7)
-      '@ariestools/sdk-react': 13.0.0(94a586a4f1ab6e5e3044536b0eaff98c)
+      '@ariestools/sdk-react': 13.0.0(@ariestools/eth-address@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@ariestools/pixel@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ethers@6.17.0)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
       '@mui/icons-material': 9.6.0(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react@19.3.3)(react@19.3.1)
       '@mui/material': 9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@xyo-network/sdk': 9.0.2(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@xyo-network/sdk-protocol@9.0.3(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(ajv@8.20.0)(ethers@6.17.0)(supports-color@7.2.0)(typescript@6.0.3)(webextension-polyfill@0.12.0)(zod@4.6.7))(zod@4.6.7)
-      '@xyo-network/xl1-blockies': 5.10.22(94a586a4f1ab6e5e3044536b0eaff98c)
+      '@xyo-network/xl1-blockies': 5.10.22(@ariestools/eth-address@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@ariestools/pixel@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@mui/material@9.6.0(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@7.2.0))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(ethers@6.17.0)(react-dom@19.3.1(react@19.3.1))(react-router@8.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
       '@xyo-network/xl1-browser-system': 5.10.22(69c5ddf668d74b4141c0088c1acd666e)
       '@xyo-network/xl1-protocol': 5.10.22(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@xyo-network/sdk@9.0.2(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@xyo-network/sdk-protocol@9.0.3(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(ajv@8.20.0)(ethers@6.17.0)(supports-color@7.2.0)(typescript@6.0.3)(webextension-polyfill@0.12.0)(zod@4.6.7))(zod@4.6.7))(ajv@8.20.0)(supports-color@7.2.0)(typescript@6.0.3)(webextension-polyfill@0.12.0)(zod@4.6.7)
       '@xyo-network/xl1-sdk': 5.10.22(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@xyo-network/sdk@9.0.2(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(@xyo-network/sdk-protocol@9.0.3(@ariestools/sdk@10.0.1(@opentelemetry/api@1.10.0)(zod@4.6.7))(@opentelemetry/api@1.10.0)(ajv@8.20.0)(ethers@6.17.0)(supports-color@7.2.0)(typescript@6.0.3)(webextension-polyfill@0.12.0)(zod@4.6.7))(zod@4.6.7))(ajv@8.20.0)(async-mutex@0.5.0)(ethers@6.17.0)(supports-color@7.2.0)(typescript@6.0.3)(webextension-polyfill@0.12.0)(zod@4.6.7)
@@ -6760,9 +6781,6 @@ snapshots:
   ignore@5.3.2: {}
 
   ignore@7.0.17: {}
-
-  immer@11.2.14:
-    optional: true
 
   import-fresh@3.3.1:
     dependencies:
@@ -7835,11 +7853,6 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  use-sync-external-store@1.7.0(react@19.3.1):
-    dependencies:
-      react: 19.3.1
-    optional: true
-
   util-deprecate@1.0.2: {}
 
   uuid@11.1.1: {}
@@ -7950,11 +7963,9 @@ snapshots:
 
   zod@4.6.7: {}
 
-  zustand@5.1.0(@types/react@19.3.3)(immer@11.2.14)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)):
+  zustand@5.1.0(@types/react@19.3.3)(react@19.3.1):
     optionalDependencies:
       '@types/react': 19.3.3
-      immer: 11.2.14
       react: 19.3.1
-      use-sync-external-store: 1.7.0(react@19.3.1)
 
   zwitch@2.0.4: {}
